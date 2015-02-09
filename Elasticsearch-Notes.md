@@ -248,3 +248,19 @@ example:
 ```
 
 curl -s -XPOST 'http://localhost:9200/_bulk' --data-binary @data_file.txt
+
+## Autocomplete
+
+To autocomplete the user, use the following filter:
+
+http://localhost:9200/autocomplete/user/_search/
+
+```
+{
+  "filter": {
+    "term": {
+      "user": "search-goes-here"
+    }
+  }
+}
+```
