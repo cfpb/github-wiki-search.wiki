@@ -264,3 +264,17 @@ http://localhost:9200/autocomplete/user/_search/
   }
 }
 ```
+
+Likewise for path:
+
+http://localhost:9200/autocomplete/path/_search/
+
+```
+{
+  "filter": {
+    "term": {
+      "path": "search-goes-here"
+    }
+  }
+}
+```
